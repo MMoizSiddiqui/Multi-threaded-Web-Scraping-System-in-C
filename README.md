@@ -215,10 +215,9 @@ The implementation contains four configured usernames and a common password:
 
 ```text
 Username:
-23k-2080
-23p-0658
-23k-2024
-23k-2037
+x
+y
+z
 
 Password:
 pass
