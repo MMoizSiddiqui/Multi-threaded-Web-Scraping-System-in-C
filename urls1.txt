@@ -1,0 +1,4 @@
+scrapeme1,https://scrapeme.live/product-category/pokemon/, //h2[@class='woocommerce-loop-product__title'], //span[@class='woocommerce-Price-amount amount']
+scrapeme2,https://scrapeme.live/product-category/pokemon/page/2/, //h2[@class='woocommerce-loop-product__title'], //span[@class='woocommerce-Price-amount amount']
+scrapeme3,https://scrapeme.live/product-category/pokemon/page/3/, //h2[@class='woocommerce-loop-product__title'], //span[@class='woocommerce-Price-amount amount']
+scrapeme4,https://scrapeme.live/product-category/pokemon/page/4/, //h2[@class='woocommerce-loop-product__title'], //span[@class='woocommerce-Price-amount amount']
